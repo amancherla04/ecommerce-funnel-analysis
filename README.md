@@ -1,5 +1,7 @@
 # Where Did the Sales Go? E-commerce Funnel Analysis (SQL + Python)
 
+**Write-up (Google Doc):** https://docs.google.com/document/d/14sNafu1bqYtwoDFtarrh5hJKk4LhxQbv8sFsreSJ6es/edit
+
 **Tools:** SQL (DuckDB), Python (pandas, Matplotlib)
 **Data:** Public e-commerce funnel dataset: 90,400 website visitors from January–April 2015, with the pages each visitor reached (home → search → payment → purchase), plus device and sex.
 
