@@ -1,0 +1,3 @@
+device,visitors,searched,reached_payment,purchased,home_to_search_pct,search_to_payment_pct,payment_to_purchase_pct,overall_conversion_pct
+Desktop,60200,30100.0,3010.0,150.0,50.0,10.0,5.0,0.25
+Mobile,30200,15100.0,3020.0,302.0,50.0,20.0,10.0,1.0

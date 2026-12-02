@@ -1,0 +1,5 @@
+device,period,visitors,home_to_search_pct,search_to_payment_pct,payment_to_purchase_pct,purchases,overall_conversion_pct
+Desktop,1) Jan–Feb,30100,50.4,15.9,4.7,114.0,0.38
+Desktop,2) Mar–Apr,30100,49.6,4.0,6.0,36.0,0.12
+Mobile,1) Jan–Feb,15100,80.0,19.8,10.4,248.0,1.64
+Mobile,2) Mar–Apr,15100,20.0,20.9,8.6,54.0,0.36

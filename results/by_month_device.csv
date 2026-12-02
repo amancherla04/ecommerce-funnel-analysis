@@ -1,0 +1,9 @@
+month,device,visitors,home_to_search_pct,search_to_payment_pct,overall_conversion_pct
+2015-01,Desktop,15050,50.0,16.2,0.4
+2015-01,Mobile,7550,79.8,19.4,1.71
+2015-02,Desktop,15050,50.7,15.6,0.36
+2015-02,Mobile,7550,80.2,20.2,1.58
+2015-03,Desktop,15050,49.0,4.0,0.09
+2015-03,Mobile,7550,20.0,22.2,0.4
+2015-04,Desktop,15050,50.3,4.0,0.15
+2015-04,Mobile,7550,20.0,19.5,0.32
